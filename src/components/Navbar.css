@@ -1,0 +1,55 @@
+.navbar {
+  position: fixed;
+  top: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+  position: relative;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  transition: all 0.3s var(--ease-smooth);
+}
+
+.nav-link:hover {
+  color: var(--text-main);
+  background: var(--bg-glass-hover);
+}
+
+.nav-link.active {
+  color: var(--bg-deep);
+  background: var(--primary-neon);
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+}
+
+.nav-brand {
+  margin-right: 1.5rem;
+  margin-left: 1rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-main);
+  letter-spacing: -0.02em;
+}
+
+.nav-brand span {
+  color: var(--secondary-neon);
+}
